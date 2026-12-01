@@ -1,0 +1,9 @@
+{
+  "name": "consulta-dni-ruc",
+  "version": "1.0.0",
+  "description": "Web para consultas de DNI y RUC usando ApisPeru",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
